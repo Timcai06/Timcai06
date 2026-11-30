@@ -1,6 +1,6 @@
 {
  "calendar": {
-  "totalContributions": 4270,
+  "totalContributions": 4274,
   "weeks": [
    {
     "contributionDays": [
@@ -2015,7 +2015,7 @@
      },
      {
       "date": "2026-11-26",
-      "contributionCount": 43,
+      "contributionCount": 44,
       "contributionLevel": "SECOND_QUARTILE"
      },
      {
@@ -2034,6 +2034,11 @@
     "contributionDays": [
      {
       "date": "2026-11-29",
+      "contributionCount": 3,
+      "contributionLevel": "FIRST_QUARTILE"
+     },
+     {
+      "date": "2026-11-30",
       "contributionCount": 0,
       "contributionLevel": "NONE"
      }
@@ -2043,7 +2048,7 @@
  },
  "punch": [
   [
-   5,
+   6,
    0,
    0,
    0,
@@ -2213,8 +2218,8 @@
    35,
    46,
    21,
-   22,
-   10,
+   23,
+   11,
    8,
    9,
    2,
@@ -2225,8 +2230,26 @@
    21
   ]
  ],
- "commits_last_year": 2398,
+ "commits_last_year": 2401,
  "recent": [
+  {
+   "repo": "TTTIM-skills",
+   "sha": "40f6313",
+   "date": "2026-11-30",
+   "message": "feat(readme-skill): add before/after comparison layout and desensitiz…"
+  },
+  {
+   "repo": "TTTIM-skills",
+   "sha": "1cf37ef",
+   "date": "2026-11-29",
+   "message": "feat(readme-skill): add baseline-locked panel engine and Humanizer co…"
+  },
+  {
+   "repo": "TTTIM-skills",
+   "sha": "a141fa0",
+   "date": "2026-11-29",
+   "message": "feat(readme-skill): enforce full-width scale, same-polarity surface h…"
+  },
   {
    "repo": "TTTIM-skills",
    "sha": "fa57916",
@@ -2238,24 +2261,6 @@
    "sha": "db24c25",
    "date": "2026-11-27",
    "message": "docs: redesign bilingual README with TTT-Readme-skill and dual-theme …"
-  },
-  {
-   "repo": "TTTIM-skills",
-   "sha": "28e7c65",
-   "date": "2026-11-27",
-   "message": "chore: remove redundant templates directory"
-  },
-  {
-   "repo": "TTTIM-skills",
-   "sha": "a5048ae",
-   "date": "2026-11-27",
-   "message": "feat: add TTT-Readme-skill for editorial GitHub READMEs"
-  },
-  {
-   "repo": "TTTIM-skills",
-   "sha": "35d02c5",
-   "date": "2026-11-27",
-   "message": "chore: enforce TTT-xxx-skill naming and rename mono-pdf to TTT-MonoPD…"
   }
  ],
  "cards": {
@@ -2278,12 +2283,12 @@
   },
   "EduCanvas": {
    "weeks": [
-    0,
     17,
     0,
     7,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -2316,8 +2321,8 @@
     0,
     0,
     0,
-    0,
     2,
+    0,
     0,
     0,
     0,
@@ -2329,12 +2334,12 @@
   },
   "TTT-I-M": {
    "weeks": [
-    67,
     16,
     3,
     39,
     0,
     1,
+    0,
     0,
     0,
     0,
