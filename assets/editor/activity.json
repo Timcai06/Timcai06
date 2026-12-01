@@ -1,6 +1,6 @@
 {
  "calendar": {
-  "totalContributions": 4274,
+  "totalContributions": 4288,
   "weeks": [
    {
     "contributionDays": [
@@ -2039,8 +2039,13 @@
      },
      {
       "date": "2026-11-30",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
+      "contributionCount": 5,
+      "contributionLevel": "FIRST_QUARTILE"
+     },
+     {
+      "date": "2026-12-01",
+      "contributionCount": 9,
+      "contributionLevel": "FIRST_QUARTILE"
      }
     ]
    }
@@ -2069,8 +2074,8 @@
    27,
    26,
    27,
-   15,
-   12,
+   16,
+   13,
    11
   ],
   [
@@ -2085,11 +2090,11 @@
    2,
    8,
    19,
-   34,
+   37,
    13,
-   19,
+   23,
    21,
-   34,
+   38,
    24,
    28,
    19,
@@ -2230,37 +2235,37 @@
    21
   ]
  ],
- "commits_last_year": 2401,
+ "commits_last_year": 2414,
  "recent": [
   {
    "repo": "TTTIM-skills",
-   "sha": "40f6313",
-   "date": "2026-11-30",
-   "message": "feat(readme-skill): add before/after comparison layout and desensitiz…"
+   "sha": "a7a382a",
+   "date": "2026-12-01",
+   "message": "docs(readme): refresh topology and catalog via TTT-Readme-skill v8"
   },
   {
    "repo": "TTTIM-skills",
-   "sha": "1cf37ef",
-   "date": "2026-11-29",
-   "message": "feat(readme-skill): add baseline-locked panel engine and Humanizer co…"
+   "sha": "b46c999",
+   "date": "2026-12-01",
+   "message": "feat(readme-skill): add AI-paper theme, paper_plot.py, edge labels, a…"
   },
   {
    "repo": "TTTIM-skills",
-   "sha": "a141fa0",
-   "date": "2026-11-29",
-   "message": "feat(readme-skill): enforce full-width scale, same-polarity surface h…"
+   "sha": "e7ca4f5",
+   "date": "2026-12-01",
+   "message": "docs(readme): apply TTT-Readme-skill v7 editorial monograph layout"
   },
   {
    "repo": "TTTIM-skills",
-   "sha": "fa57916",
-   "date": "2026-11-27",
-   "message": "feat(readme-skill): bundle editorial panel engine and redesign repo m…"
+   "sha": "88c2591",
+   "date": "2026-12-01",
+   "message": "feat(readme-skill): v7 monograph masthead, section plates, and cartog…"
   },
   {
    "repo": "TTTIM-skills",
-   "sha": "db24c25",
-   "date": "2026-11-27",
-   "message": "docs: redesign bilingual README with TTT-Readme-skill and dual-theme …"
+   "sha": "c0d13e3",
+   "date": "2026-12-01",
+   "message": "docs(readme-skill): left-aligned editorial README, caption grammar, v…"
   }
  ],
  "cards": {
