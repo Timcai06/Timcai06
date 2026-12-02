@@ -1,6 +1,6 @@
 {
  "calendar": {
-  "totalContributions": 4288,
+  "totalContributions": 4402,
   "weeks": [
    {
     "contributionDays": [
@@ -2010,23 +2010,23 @@
      },
      {
       "date": "2026-11-25",
-      "contributionCount": 39,
+      "contributionCount": 40,
       "contributionLevel": "SECOND_QUARTILE"
      },
      {
       "date": "2026-11-26",
-      "contributionCount": 44,
+      "contributionCount": 47,
       "contributionLevel": "SECOND_QUARTILE"
      },
      {
       "date": "2026-11-27",
-      "contributionCount": 8,
+      "contributionCount": 18,
       "contributionLevel": "FIRST_QUARTILE"
      },
      {
       "date": "2026-11-28",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
+      "contributionCount": 3,
+      "contributionLevel": "FIRST_QUARTILE"
      }
     ]
    },
@@ -2034,17 +2034,22 @@
     "contributionDays": [
      {
       "date": "2026-11-29",
-      "contributionCount": 3,
-      "contributionLevel": "FIRST_QUARTILE"
-     },
-     {
-      "date": "2026-11-30",
       "contributionCount": 5,
       "contributionLevel": "FIRST_QUARTILE"
      },
      {
+      "date": "2026-11-30",
+      "contributionCount": 29,
+      "contributionLevel": "FIRST_QUARTILE"
+     },
+     {
       "date": "2026-12-01",
-      "contributionCount": 9,
+      "contributionCount": 76,
+      "contributionLevel": "THIRD_QUARTILE"
+     },
+     {
+      "date": "2026-12-02",
+      "contributionCount": 4,
       "contributionLevel": "FIRST_QUARTILE"
      }
     ]
@@ -2097,7 +2102,7 @@
    38,
    24,
    28,
-   19,
+   21,
    29,
    22,
    13,
@@ -2120,8 +2125,8 @@
    7,
    42,
    28,
-   8,
-   13,
+   9,
+   14,
    14,
    34,
    25,
@@ -2235,37 +2240,37 @@
    21
   ]
  ],
- "commits_last_year": 2414,
+ "commits_last_year": 2418,
  "recent": [
+  {
+   "repo": "TTTIM-skills",
+   "sha": "1e2963f",
+   "date": "2026-12-02",
+   "message": "docs(readme): redesign repository homepage with bespoke Atelier folio…"
+  },
+  {
+   "repo": "TTTIM-skills",
+   "sha": "6239eb9",
+   "date": "2026-12-02",
+   "message": "feat(readme-skill): unbundle rigid templates into bespoke art-directi…"
+  },
+  {
+   "repo": "TTT-I-M",
+   "sha": "4c06c9f",
+   "date": "2026-12-01",
+   "message": "Merge remote-tracking branch 'origin/main'"
+  },
+  {
+   "repo": "TTT-I-M",
+   "sha": "d04c589",
+   "date": "2026-12-01",
+   "message": "docs(readme): redesign README with paper preset, conda empirical surv…"
+  },
   {
    "repo": "TTTIM-skills",
    "sha": "a7a382a",
    "date": "2026-12-01",
    "message": "docs(readme): refresh topology and catalog via TTT-Readme-skill v8"
-  },
-  {
-   "repo": "TTTIM-skills",
-   "sha": "b46c999",
-   "date": "2026-12-01",
-   "message": "feat(readme-skill): add AI-paper theme, paper_plot.py, edge labels, a…"
-  },
-  {
-   "repo": "TTTIM-skills",
-   "sha": "e7ca4f5",
-   "date": "2026-12-01",
-   "message": "docs(readme): apply TTT-Readme-skill v7 editorial monograph layout"
-  },
-  {
-   "repo": "TTTIM-skills",
-   "sha": "88c2591",
-   "date": "2026-12-01",
-   "message": "feat(readme-skill): v7 monograph masthead, section plates, and cartog…"
-  },
-  {
-   "repo": "TTTIM-skills",
-   "sha": "c0d13e3",
-   "date": "2026-12-01",
-   "message": "docs(readme-skill): left-aligned editorial README, caption grammar, v…"
   }
  ],
  "cards": {
@@ -2350,9 +2355,9 @@
     0,
     0,
     0,
-    0
+    2
    ],
-   "last_commit": "2026-10-12"
+   "last_commit": "2026-12-01"
   }
  }
 }
