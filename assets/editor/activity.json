@@ -1,46 +1,7 @@
 {
  "calendar": {
-  "totalContributions": 4486,
+  "totalContributions": 4487,
   "weeks": [
-   {
-    "contributionDays": [
-     {
-      "date": "2025-11-30",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-     },
-     {
-      "date": "2025-12-01",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-     },
-     {
-      "date": "2025-12-02",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-     },
-     {
-      "date": "2025-12-03",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-     },
-     {
-      "date": "2025-12-04",
-      "contributionCount": 2,
-      "contributionLevel": "FIRST_QUARTILE"
-     },
-     {
-      "date": "2025-12-05",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-     },
-     {
-      "date": "2025-12-06",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-     }
-    ]
-   },
    {
     "contributionDays": [
      {
@@ -2059,11 +2020,20 @@
      },
      {
       "date": "2026-12-04",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
+      "contributionCount": 1,
+      "contributionLevel": "FIRST_QUARTILE"
      },
      {
       "date": "2026-12-05",
+      "contributionCount": 0,
+      "contributionLevel": "NONE"
+     }
+    ]
+   },
+   {
+    "contributionDays": [
+     {
+      "date": "2026-12-06",
       "contributionCount": 0,
       "contributionLevel": "NONE"
      }
@@ -2214,7 +2184,7 @@
    4,
    7,
    19,
-   50,
+   51,
    45,
    50,
    30,
@@ -2255,8 +2225,14 @@
    21
   ]
  ],
- "commits_last_year": 2418,
+ "commits_last_year": 2419,
  "recent": [
+  {
+   "repo": "TTTIM-skills",
+   "sha": "6232e55",
+   "date": "2026-12-05",
+   "message": "feat(readme-skill): add anti-spreadsheet catalog check and refine rep…"
+  },
   {
    "repo": "TTTIM-skills",
    "sha": "1e2963f",
@@ -2280,12 +2256,6 @@
    "sha": "d04c589",
    "date": "2026-12-01",
    "message": "docs(readme): redesign README with paper preset, conda empirical surv…"
-  },
-  {
-   "repo": "TTTIM-skills",
-   "sha": "a7a382a",
-   "date": "2026-12-01",
-   "message": "docs(readme): refresh topology and catalog via TTT-Readme-skill v8"
   }
  ],
  "cards": {
