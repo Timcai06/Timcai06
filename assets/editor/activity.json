@@ -1,6 +1,6 @@
 {
  "calendar": {
-  "totalContributions": 4487,
+  "totalContributions": 4485,
   "weeks": [
    {
     "contributionDays": [
@@ -2036,6 +2036,11 @@
       "date": "2026-12-06",
       "contributionCount": 0,
       "contributionLevel": "NONE"
+     },
+     {
+      "date": "2026-12-07",
+      "contributionCount": 0,
+      "contributionLevel": "NONE"
      }
     ]
    }
@@ -2278,11 +2283,11 @@
   },
   "EduCanvas": {
    "weeks": [
-    17,
     0,
     7,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -2315,8 +2320,8 @@
     0,
     0,
     0,
-    0,
     2,
+    0,
     0,
     0,
     0,
@@ -2329,7 +2334,6 @@
   },
   "TTT-I-M": {
    "weeks": [
-    16,
     3,
     39,
     0,
@@ -2340,7 +2344,8 @@
     0,
     0,
     0,
-    2
+    2,
+    0
    ],
    "last_commit": "2026-12-01"
   }
