@@ -157,9 +157,9 @@
 <h1 id="more" align="center"><sub><samp>04</samp></sub><br>更多<br><sub>More</sub></h1>
 <p align="center"><sub>在建项目、其他作品与数学建模。</sub></p>
 <details open>
-<summary><kbd>Sophon AI</kbd> &nbsp;<b>官网设计与开发</b> — Home · RSI-LNN · Long-term Memory</summary>
+<summary><kbd>Sophon AI</kbd> &nbsp;<b>官网与控制台设计与开发</b> — Home · RSI-LNN · Long-term Memory · Memory Console</summary>
 <p><sub>代码仓库暂未公开</sub></p>
-<p>围绕长期记忆与 RSI-LNN 构建的官网设计与开发，结合交互叙事、前端动效与 3D 视觉。</p>
+<p>围绕长期记忆、RSI-LNN 与 Memory Console 构建的官网与控制台设计与开发，涵盖 3D 视觉叙事、WebGL2 像素抖动登录页、双时态记忆溯源、知识图谱与原生 SVG 指标面板。</p>
 <p><img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&amp;logo=threedotjs&amp;logoColor=white" alt="Three.js"> <img src="https://img.shields.io/badge/React_Three_Fiber-000000?style=flat-square&amp;logo=threedotjs&amp;logoColor=white" alt="React Three Fiber"> <img src="https://img.shields.io/badge/Lenis-30363D?style=flat-square" alt="Lenis"> <img src="https://img.shields.io/badge/OGL-30363D?style=flat-square" alt="OGL"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/GSAP-0AE448?style=flat-square&amp;logo=greensock&amp;logoColor=black" alt="GSAP"></p>
 <h3>01 / Home</h3>
 <a href="./assets/showcase/sophon-poster-home.png">
@@ -211,6 +211,60 @@
   <img src="./assets/showcase/sophon-poster-memory.png?v=f638df89" width="100%" alt="长期记忆页面原有截图：米白色流体视觉、记忆叙事与 Bitemporal 章节">
 </picture>
 </a>
+
+<br>
+
+<h3>04 / Memory Console</h3>
+<a href="./assets/showcase/sophon-poster-console.png">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/showcase/sophon-poster-console-light.png?v=fd2bc086">
+  <img src="./assets/showcase/sophon-poster-console.png?v=b027a099" width="100%" alt="Sophon Memory Console（英文界面，支持 GitHub 深浅色自动切换）：顶部为 WebGL2 8x8 Bayer 抖动分屏登录页，下方为知识图谱拓扑、双时态 as_of 记忆溯源、原生 SVG 请求指标与调用日志抽屉">
+</picture>
+</a>
+<details>
+<summary><sub>查看 Memory Console 完整截图 · 5 张（支持深浅色自动切换）</sub></summary>
+
+<p align="center"><b>Sign in · 分屏登录与 WebGL2 Bayer 像素场</b></p>
+<a href="./assets/showcase/sophon-console-2026-12/console-login-dark.jpg">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/showcase/sophon-console-2026-12/console-login-light.jpg?v=47d09f8e">
+  <img src="./assets/showcase/sophon-console-2026-12/console-login-dark.jpg?v=2df46bae" width="100%" alt="Sign in · 分屏登录与 WebGL2 Bayer 像素场">
+</picture>
+</a>
+
+<p align="center"><b>Graph · 实体与记忆关系图谱</b></p>
+<a href="./assets/showcase/sophon-console-2026-12/console-graph-dark.jpg">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/showcase/sophon-console-2026-12/console-graph-light.jpg?v=1c0a59ea">
+  <img src="./assets/showcase/sophon-console-2026-12/console-graph-dark.jpg?v=55061d31" width="100%" alt="Graph · 实体与记忆关系图谱">
+</picture>
+</a>
+
+<p align="center"><b>Memories · 双时态 as_of 版本切片与来源溯源</b></p>
+<a href="./assets/showcase/sophon-console-2026-12/console-memories-dark.jpg">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/showcase/sophon-console-2026-12/console-memories-light.jpg?v=c6f319f8">
+  <img src="./assets/showcase/sophon-console-2026-12/console-memories-dark.jpg?v=89b62d63" width="100%" alt="Memories · 双时态 as_of 版本切片与来源溯源">
+</picture>
+</a>
+
+<p align="center"><b>Overview · 原生 SVG 请求量与 p50–p95 延迟图表</b></p>
+<a href="./assets/showcase/sophon-console-2026-12/console-overview-dark.jpg">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/showcase/sophon-console-2026-12/console-overview-light.jpg?v=0db488fe">
+  <img src="./assets/showcase/sophon-console-2026-12/console-overview-dark.jpg?v=54e0e664" width="100%" alt="Overview · 原生 SVG 请求量与 p50–p95 延迟图表">
+</picture>
+</a>
+
+<p align="center"><b>Requests · 实时调用台账与右侧审计抽屉</b></p>
+<a href="./assets/showcase/sophon-console-2026-12/console-requests-dark.jpg">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/showcase/sophon-console-2026-12/console-requests-light.jpg?v=dde5a5d1">
+  <img src="./assets/showcase/sophon-console-2026-12/console-requests-dark.jpg?v=23cd6566" width="100%" alt="Requests · 实时调用台账与右侧审计抽屉">
+</picture>
+</a>
+
+</details>
 </details>
 
 <br>

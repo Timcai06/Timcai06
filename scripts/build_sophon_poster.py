@@ -7,6 +7,7 @@ from visual_style import WIDTH, DISPLAY_SIZE, CAPTION_SIZE, HERO_RADIUS, DETAIL_
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / 'assets/showcase'
 GALLERY = BASE / 'sophon-2026-11'
+CONSOLE_GALLERY = BASE / 'sophon-console-2026-12'
 FONTS = BASE / 'fonts'
 DARK, PAPER, MUTED, GREEN = '#0a0c0b', '#e8e4d8', '#aaa9a4', '#d1d0c8'
 FRAME, CORNER = '#59636f', '#a7b3c0'
@@ -92,6 +93,64 @@ def build(light=False):
     return panels
 
 
+def console_picture(canvas, name, box, light=False, radius=DETAIL_RADIUS, cut=0):
+    suffix = 'light' if light else 'dark'
+    source = Image.open(CONSOLE_GALLERY / f'{name}-{suffix}.jpg')
+    canvas.paste(ImageOps.fit(source, box[2:], method=Image.Resampling.LANCZOS), box[:2])
+    frame(canvas, box, radius=radius, cut=cut)
+
+
+def build_console(light=False):
+    global PAPER, MUTED, GREEN, FRAME, CORNER
+    colors = palette(light)
+    PAPER, MUTED, GREEN = colors['ink'], colors['muted'], colors['ink']
+    FRAME, CORNER = colors['frame'], colors['muted']
+
+    console = Image.new('RGBA', (WIDTH, 2368), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(console)
+
+    # Top metadata strip
+    text(console, (80, 18), 'SOPHON / MEMORY CONSOLE', 20, MUTED)
+    mode_tag = 'ADAPTIVE DARK & LIGHT · ENGLISH UI'
+    text(console, (1720 - font('DMMono-Regular.ttf', 20).getlength(mode_tag), 18), mode_tag, 20, MUTED)
+    draw.line((80, 56, 1720, 56), fill=colors['rail'], width=2)
+
+    # Row 1: Full-width split-screen Login + WebGL2 Bayer PixelDitherField (16:10 native)
+    console_picture(console, 'console-login', (80, 84, 1640, 1025), light=light, radius=HERO_RADIUS, cut=0)
+
+    # Row 2: Asymmetric Knowledge Graph (1000x625) + Memories Bitemporal Slicer (610x381) + index block
+    console_picture(console, 'console-graph', (80, 1139, 1000, 625), light=light, radius=DETAIL_RADIUS, cut=24)
+    console_picture(console, 'console-memories', (1110, 1139, 610, 381), light=light, radius=DETAIL_RADIUS, cut=20)
+
+    draw.line((1110, 1546, 1720, 1546), fill=colors['rail'], width=2)
+    specs = [
+        ('01  LOGIN', 'WEBGL2 BAYER DITHER'),
+        ('02  GRAPH', 'USER & TAG TOPOLOGY'),
+        ('03  MEMORIES', 'BITEMPORAL AS_OF SLICER'),
+        ('04  TELEMETRY', 'SVG METRICS & LEDGER'),
+    ]
+    mono18 = font('DMMono-Regular.ttf', 18)
+    for idx, (left_lbl, right_lbl) in enumerate(specs):
+        y = 1568 + idx * 48
+        text(console, (1110, y), left_lbl, 18, PAPER)
+        text(console, (1720 - mono18.getlength(right_lbl), y), right_lbl, 18, MUTED)
+
+    # Row 3: Symmetric Overview Telemetry (805x503) + Requests Evidence Ledger (805x503)
+    console_picture(console, 'console-overview', (80, 1794, 805, 503), light=light, radius=DETAIL_RADIUS, cut=0)
+    console_picture(console, 'console-requests', (915, 1794, 805, 503), light=light, radius=DETAIL_RADIUS, cut=24)
+
+    # Bottom colophon
+    text(console, (80, 2324), 'TIMCAI06 / SOPHON MEMORY CONSOLE', 16, MUTED)
+    stack_tag = 'REACT 19 · TAILWIND V4 · WEBGL2 · NATIVE SVG'
+    text(console, (1720 - font('DMMono-Regular.ttf', 16).getlength(stack_tag), 2324), stack_tag, 16, MUTED)
+
+    suffix = '-light' if light else ''
+    console.save(BASE / f'sophon-poster-console{suffix}.png', optimize=True)
+    return console
+
+
 if __name__ == '__main__':
     build()
     build(light=True)
+    build_console()
+    build_console(light=True)
