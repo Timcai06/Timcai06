@@ -1,6 +1,6 @@
 {
  "calendar": {
-  "totalContributions": 4497,
+  "totalContributions": 4642,
   "weeks": [
    {
     "contributionDays": [
@@ -2020,7 +2020,7 @@
      },
      {
       "date": "2026-12-04",
-      "contributionCount": 1,
+      "contributionCount": 2,
       "contributionLevel": "FIRST_QUARTILE"
      },
      {
@@ -2039,18 +2039,23 @@
      },
      {
       "date": "2026-12-07",
-      "contributionCount": 6,
-      "contributionLevel": "FIRST_QUARTILE"
+      "contributionCount": 61,
+      "contributionLevel": "SECOND_QUARTILE"
      },
      {
       "date": "2026-12-08",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
+      "contributionCount": 28,
+      "contributionLevel": "FIRST_QUARTILE"
      },
      {
       "date": "2026-12-09",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
+      "contributionCount": 59,
+      "contributionLevel": "SECOND_QUARTILE"
+     },
+     {
+      "date": "2026-12-10",
+      "contributionCount": 2,
+      "contributionLevel": "FIRST_QUARTILE"
      }
     ]
    }
@@ -2149,7 +2154,7 @@
    16,
    49,
    21,
-   30,
+   31,
    17,
    32,
    34,
@@ -2240,8 +2245,14 @@
    21
   ]
  ],
- "commits_last_year": 2419,
+ "commits_last_year": 2420,
  "recent": [
+  {
+   "repo": "Timcai06",
+   "sha": "e8c5a9f",
+   "date": "2026-12-10",
+   "message": "feat(showcase): add dual-theme Sophon Memory Console poster and gallery"
+  },
   {
    "repo": "TTTIM-skills",
    "sha": "6232e55",
@@ -2265,12 +2276,6 @@
    "sha": "4c06c9f",
    "date": "2026-12-01",
    "message": "Merge remote-tracking branch 'origin/main'"
-  },
-  {
-   "repo": "TTT-I-M",
-   "sha": "d04c589",
-   "date": "2026-12-01",
-   "message": "docs(readme): redesign README with paper preset, conda empirical surv…"
   }
  ],
  "cards": {
